@@ -1,1 +1,22 @@
-Question
+# Overview
+Question is the way to ask semantic network in order to check your assumptions. Also it helps to find some knowledge, despite it is defined explicitly or implicitly (i.e. can be inferred from the available data). In code there are **Inventor.Core.IQuestion** interface and classes, which implement this interface (listed below). IQuestion interface has **Ask** method, which returns [result answer](https://github.com/CourageAndrey/AI/wiki/Answers), and **Preconditions** property, which is used for more complex questions (with unreal conditions). All precondition statements are added to semantic network before question processing and removed back after question is answered.
+
+# Types of questions
+* **CheckStatementQuestion** - check if some Statement is true or false according to previously defined statements.
+* **ComparisonQuestion** - compares two values, tries to guess sign between them (defined by Comparison statements).
+* **DescribeSubjectAreaQuestion** - enumerates concepts within some subject area (defined by Group statements).
+* **EnumerateChildrenQuestion** - enumerates descendants of some concept (defined by Is statements).
+* **EnumerateContainersQuestion** - enumerates containers of some concept (defined by HasPart statements).
+* **EnumeratePartsQuestion** - enumerates parts of some concept (defined by HasPart statements).
+* **EnumerateSignsQuestion** - enumerates signs of some concept (defined by HasSign statements).
+* **FindSubjectAreaQuestion** - enumerates subject areas, included some concept (defined by Group statements).
+* **HasSignQuestion** - checks if some concept has certain sign or not (defined by HasSign statements).
+* **HasSignsQuestion** - checks if some concept has signs or not (defined by HasSign statements).
+* **IsPartOfQuestion** - checks if some concept is a part of another one (defined by HasPart statements).
+* **IsQuestion** - checks if some concept is a descendant of another one (defined by Is statements).
+* **IsSignQuestion** - checks if some concept is a sign or not (defined by concept attributes and HasSign statements).
+* **IsSubjectAreaQuestion** - checks if some concept is used as subject area or not (defined by Group statements).
+* **IsValueQuestion** - checks if some concept is a value or not (defined by concept attributes and HasSignValue statements).
+* **ProcessesQuestion** - compares mutual sequence of two processes (defined by Processes statements).
+* **SignValueQuestion** - gets the value of some sign of certain concept (defined by HasSignValue statements).
+* **WhatQuestion** - describes concept according to some of its statements (Is, HasSign and HasSignValue).
