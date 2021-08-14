@@ -6,4 +6,7 @@ A [semantic network](https://en.wikipedia.org/wiki/Semantic_network) is a [knowl
 * [Concept](https://github.com/CourageAndrey/AI/wiki/Concepts)
 * [Statement](https://github.com/CourageAndrey/AI/wiki/Statements)
 * [Question](https://github.com/CourageAndrey/AI/wiki/Questions)
-* [Answer](https://github.com/CourageAndrey/AI/wiki/Answers)
+
+
+***
+**_This project is actually semantic networks related framework. It does not have its own value without end user semantic networks (or knowledge bases or decision making/supporting systems), based on it._**
