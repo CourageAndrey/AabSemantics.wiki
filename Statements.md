@@ -1,1 +1,14 @@
-Statement
+# General
+Statement is represented by **Inventor.Core.IStatement interface** and bunch of classes (listed below), which implement this interface. IStatement interface inherits **Inventor.Core.INamed**.
+
+# Properties
+* **Name** (inherited from INamed) - displayed name of statement. As it is localizable, please, refer to [corresponding wiki page](https://github.com/CourageAndrey/AI/wiki/Localization). Unlike [concepts](https://github.com/CourageAndrey/AI/wiki/Concepts), Name and Hint of statements are not editable. However, it is possible to create your own implementation of IStatement interface with editable names.
+* **Hint** - explanation or tooltip, attached to statement.
+* **Context** - context, which statements belongs to. See [corresponding wiki page](https://github.com/CourageAndrey/AI/wiki/Contexts) in order to understand how contexts work.
+
+# Methods
+* **GetChildConcepts** - enumerate all concepts, used within this statement (or connected by it).
+* **DescribeTrue** - return [formatted line](https://github.com/CourageAndrey/AI/wiki/Formatted-text) of this statement.
+* **DescribeFalse** - return [formatted line](https://github.com/CourageAndrey/AI/wiki/Formatted-text) of negated form of this statement.
+* **DescribeQuestion** - return [formatted line](https://github.com/CourageAndrey/AI/wiki/Formatted-text) of question, checking for this statement.
+* **CheckUnique** - checks across statements in order to ensure that there are no duplications.
