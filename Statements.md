@@ -13,7 +13,7 @@ Statement is represented by **Inventor.Core.IStatement interface** and bunch of 
 * **DescribeQuestion** - return [formatted line](https://github.com/CourageAndrey/AI/wiki/Formatted-text) of question, checking for this statement.
 * **CheckUnique** - checks across statements in order to ensure that there are no duplications.
 
-#Types
+# Types
 * **HasPartStatement** - defines "W has part P" or "W consists of P" relationships between concepts.
 * **GroupStatement** - defines "subject area A includes C concept" relationships.
 * **HasSignStatement** - defines "C has S sign" relationships.
