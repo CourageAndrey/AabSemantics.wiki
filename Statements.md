@@ -12,3 +12,12 @@ Statement is represented by **Inventor.Core.IStatement interface** and bunch of 
 * **DescribeFalse** - return [formatted line](https://github.com/CourageAndrey/AI/wiki/Formatted-text) of negated form of this statement.
 * **DescribeQuestion** - return [formatted line](https://github.com/CourageAndrey/AI/wiki/Formatted-text) of question, checking for this statement.
 * **CheckUnique** - checks across statements in order to ensure that there are no duplications.
+
+#Types
+* **HasPartStatement** - defines "W has part P" or "W consists of P" relationships between concepts.
+* **GroupStatement** - defines "subject area A includes C concept" relationships.
+* **HasSignStatement** - defines "C has S sign" relationships.
+* **IsStatement** - defines "D is A" relationships.
+* **SignValueStatement** - defines "S sign value of C is V" relationships.
+* **ComparisonStatement** - defines some kind of equation between two values.
+* **ProcessesStatement** - defines some kind of sequence between two processes.
