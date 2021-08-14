@@ -7,7 +7,3 @@ A [semantic network](https://en.wikipedia.org/wiki/Semantic_network) is a [knowl
 * [Statement](https://github.com/CourageAndrey/AI/wiki/Statements)
 * [Question](https://github.com/CourageAndrey/AI/wiki/Questions)
 * [Answer](https://github.com/CourageAndrey/AI/wiki/Answers)
-* [Formatted text](https://github.com/CourageAndrey/AI/wiki/Formatted-text)
-* [Attribute](https://github.com/CourageAndrey/AI/wiki/Attributes)
-* [System concepts](https://github.com/CourageAndrey/AI/wiki/System-concepts)
-* [Localization](https://github.com/CourageAndrey/AI/wiki/Localization)
