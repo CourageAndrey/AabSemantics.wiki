@@ -25,5 +25,7 @@ This interfaces declares **CreateQuestionContext** method, which creates child I
 * **QuestionRepository** - metadata repository, which contains definitions of all allowed question types.
 * **AttributeRepository** - metadata repository, which contains definitions of all allowed attribute types.
 
+If you want to read more about repositories, please refer to [extensibility section](https://github.com/CourageAndrey/AI/wiki/Extensibility).
+
 # IQuestionProcessingContext
 Both typed and untyped versions of this interface just provide access to **Question** property.
