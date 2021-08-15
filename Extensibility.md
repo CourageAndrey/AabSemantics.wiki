@@ -1,0 +1,5 @@
+# Create custom implementations
+All this engine code works with abstractions. It means, that you can easily create your own implementations of [ISemanticNetwork](https://github.com/CourageAndrey/AI/wiki/Semantic-networks), [IConcept](https://github.com/CourageAndrey/AI/wiki/Concepts), [IStatement](https://github.com/CourageAndrey/AI/wiki/Statements) and others. Also, you can subclass existing implementations and change their behavior.
+
+# Repositories
+[Processing contexts](https://github.com/CourageAndrey/AI/wiki/Contexts) grant you access to semantic network's metadata: StatementRepository, QuestionRepository and AttributeRepository. Statements, questions, and [concept attributes](https://github.com/CourageAndrey/AI/wiki/Attributes) - are the most common ways to expand functional capabilities of semantic network. Now you can easily improve engine without working with repositories. However, it allows to use all new added functionality automatically within standard WPF-client application. Also, as engine is being constantly improved, usage of repositories may become necessary.
