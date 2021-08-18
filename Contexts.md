@@ -29,3 +29,7 @@ If you want to read more about repositories, please refer to [extensibility sect
 
 # IQuestionProcessingContext
 Both typed and untyped versions of this interface just provide access to **Question** property.
+
+
+***
+[Contexts classes unit tests](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Test/Base/ContextsTest.cs) can reveal more details.
