@@ -20,3 +20,10 @@ Question is the way to ask semantic network in order to check your assumptions. 
 * **ProcessesQuestion** - compares mutual sequence of two processes (defined by Processes statements).
 * **SignValueQuestion** - gets the value of some sign of certain concept (defined by HasSignValue statements).
 * **WhatQuestion** - describes concept according to some of its statements (Is, HasSign and HasSignValue).
+
+# Declarative form
+You can also ask questions in declarative form. For example, all lines below do the same:
+* var question = new HasSignQuestion(concept, sign, true); var answer = question.Ask(semanticNetwork.Context);
+* var answer = semanticNetwork.Ask().IfHasSign(concept, sign);
+
+See [SubjectQuestionExtensions class source code](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Core/QuestionBuilder.cs) for more details.
