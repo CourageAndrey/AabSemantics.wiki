@@ -28,4 +28,4 @@ You can also declare statements in subject-form. For example, all lines below do
 * var newStatement = semanticNetwork.DeclareThat(descendant).IsDescendantOf(ancestor);
 * var newStatement = semanticNetwork.DeclareThat(ancestor).IsAncestorOf(descendant);
 
-See [SubjectStatementExtensions class source code](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Core/StatementBuilder.cs) for more details.
+See SubjectStatementExtensions class [source code](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Core/StatementBuilder.cs) or [unit tests](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Test/Statements/StatementBuilderTest.cs) for more details. 
