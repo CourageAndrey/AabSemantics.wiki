@@ -21,3 +21,11 @@ Statement is represented by **Inventor.Core.IStatement interface** and bunch of 
 * **SignValueStatement** - defines "S sign value of C is V" relationships.
 * **ComparisonStatement** - defines some kind of equation between two values.
 * **ProcessesStatement** - defines some kind of sequence between two processes.
+
+# Declarative (subject-driven) form
+You can also declare statements in subject-form. For example, all lines below do the same:
+* var newStatement = new IsStatement(descendant, ancestor); semanticNetwork.Statements.Add(newStatement);
+* var newStatement = semanticNetwork.DeclareThat(descendant).IsDescendantOf(ancestor);
+* var newStatement = semanticNetwork.DeclareThat(ancestor).IsAncestorOf(descendant);
+
+See [SubjectStatementExtensions class source code](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Core/StatementBuilder.cs) for more details.
