@@ -26,4 +26,4 @@ You can also ask questions in declarative form. For example, all lines below do 
 * var question = new HasSignQuestion(concept, sign, true); var answer = question.Ask(semanticNetwork.Context);
 * var answer = semanticNetwork.Ask().IfHasSign(concept, sign);
 
-See [SubjectQuestionExtensions class source code](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Core/QuestionBuilder.cs) for more details.
+See SubjectQuestionExtensions class [source code](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Core/QuestionBuilder.cs) or [unit tests](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Test/Questions/QuestionBuilderTest.cs) for more details. 
