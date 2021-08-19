@@ -7,15 +7,8 @@ Semantic network is represented by **Inventor.Core.ISemanticNetwork interface** 
 * **Concepts** - collection of concepts, defined within current semantic network, [read more](https://github.com/CourageAndrey/AI/wiki/Concepts).
 * **Statements** - collection of statements (relationships between concepts), defined within current semantic network, [read more](https://github.com/CourageAndrey/AI/wiki/Statements).
 
-# Methods
-* **Save** saves current semantic network to XML file.
-
 # Events
 * **ConceptAdded** raises, when new concept is added to semantic network.
 * **ConceptRemoved** raises, when some concept is removed from semantic network.
 * **StatementAdded** raises, when new statement is added to semantic network.
 * **StatementRemoved** raises, when some statement is removed from semantic network.
-
-
-***
-**_Please, be warned, that "Save" method and all events are legacy parts of the project. It means, that all of them can be deleted at any moment._**
