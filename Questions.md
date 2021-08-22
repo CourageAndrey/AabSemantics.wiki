@@ -10,6 +10,8 @@ Question is the way to ask semantic network in order to check your assumptions. 
 * **EnumeratePartsQuestion** - enumerates parts of some concept (defined by HasPart statements).
 * **EnumerateSignsQuestion** - enumerates signs of some concept (defined by HasSign statements).
 * **FindSubjectAreaQuestion** - enumerates subject areas, included some concept (defined by Group statements).
+* **GetCommonQuestion** - get equal sign values for comparable concepts.
+* **GetDifferencesQuestion** - get different sign values for comparable concepts.
 * **HasSignQuestion** - checks if some concept has certain sign or not (defined by HasSign statements).
 * **HasSignsQuestion** - checks if some concept has signs or not (defined by HasSign statements).
 * **IsPartOfQuestion** - checks if some concept is a part of another one (defined by HasPart statements).
