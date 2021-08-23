@@ -1,5 +1,5 @@
 # General
-Concept is represented by **Inventor.Core.IConcept interface** and **Inventor.Core.Base.Concept class**, which implements this interface. IConcept interface inherits **Inventor.Core.INamed**.
+Concept is represented by **Inventor.Core.IConcept interface** and **Inventor.Core.Base.Concept class**, which implements this interface. IConcept interface inherits **Inventor.Core.IKnowledge** (which inherits **Inventor.Core.INamed** and **Inventor.Core.IIdentifiable**).
 
 # Properties
 * **Name** (inherited from INamed) - displayed name of concept. As it is localizable, please, refer to [corresponding wiki page](https://github.com/CourageAndrey/AI/wiki/Localization).
