@@ -2,6 +2,7 @@
 Statement is represented by **Inventor.Core.IStatement interface** and bunch of classes (listed below), which implement this interface. IStatement interface inherits **Inventor.Core.IKnowledge** (which inherits **Inventor.Core.INamed** and **Inventor.Core.IIdentifiable**).
 
 # Properties
+* **ID** (inherited from IIdentifiable) - unique identifier of statement.
 * **Name** (inherited from INamed) - displayed name of statement. As it is localizable, please, refer to [corresponding wiki page](https://github.com/CourageAndrey/AI/wiki/Localization). Unlike [concepts](https://github.com/CourageAndrey/AI/wiki/Concepts), Name and Hint of statements are not editable. However, it is possible to create your own implementation of IStatement interface with editable names.
 * **Hint** - explanation or tooltip, attached to statement.
 * **Context** - context, which statements belongs to. See [corresponding wiki page](https://github.com/CourageAndrey/AI/wiki/Contexts) in order to understand how contexts work.
