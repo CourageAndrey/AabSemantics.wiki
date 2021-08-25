@@ -5,7 +5,8 @@ Question is the way to ask semantic network in order to check your assumptions. 
 * **CheckStatementQuestion** - check if some Statement is true or false according to previously defined statements.
 * **ComparisonQuestion** - compares two values, tries to guess sign between them (defined by Comparison statements).
 * **DescribeSubjectAreaQuestion** - enumerates concepts within some subject area (defined by Group statements).
-* **EnumerateChildrenQuestion** - enumerates descendants of some concept (defined by Is statements).
+* **EnumerateAncestorsQuestion** - enumerates ancestors of some concept (defined by Is statements).
+* **EnumerateDescendantsQuestion** - enumerates descendants of some concept (defined by Is statements).
 * **EnumerateContainersQuestion** - enumerates containers of some concept (defined by HasPart statements).
 * **EnumeratePartsQuestion** - enumerates parts of some concept (defined by HasPart statements).
 * **EnumerateSignsQuestion** - enumerates signs of some concept (defined by HasSign statements).
