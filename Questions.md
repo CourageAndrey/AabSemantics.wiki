@@ -1,7 +1,7 @@
 # Overview
 Question is the way to ask semantic network in order to check your assumptions. Also it helps to find some knowledge, despite it is defined explicitly or implicitly (i.e. can be inferred from the available data). In code there are **Inventor.Core.IQuestion** interface and classes, which implement this interface (listed below). IQuestion interface has **Ask** method, which returns [result answer](https://github.com/CourageAndrey/AI/wiki/Answers), and **Preconditions** property, which is used for more complex questions (with unreal conditions). All precondition statements are added to semantic network before question processing and removed back after question is answered.
 
-# Types of questions
+# Existing types of questions
 * **CheckStatementQuestion** - check if some Statement is true or false according to previously defined statements.
 * **ComparisonQuestion** - compares two values, tries to guess sign between them (defined by Comparison statements).
 * **DescribeSubjectAreaQuestion** - enumerates concepts within some subject area (defined by Group statements).
@@ -29,4 +29,11 @@ You can also ask questions in declarative form. For example, all lines below do 
 * var question = new HasSignQuestion(concept, sign, true); var answer = question.Ask(semanticNetwork.Context);
 * var answer = semanticNetwork.Ask().IfHasSign(concept, sign);
 
-See SubjectQuestionExtensions class [source code](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Core/QuestionBuilder.cs) or [unit tests](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Test/Questions/QuestionBuilderTest.cs) for more details. 
+See SubjectQuestionExtensions class [source code](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Core/QuestionBuilder.cs) or [unit tests](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Test/Questions/QuestionBuilderTest.cs) for more details.
+
+# Custom questions
+Feel free to add your own types of questions. There are 3 ways to do this:
+* The easiest approach is to subclass **Inventor.Questions.Question** class (with **Process** method) and implement it using **StatementQuestionProcessor**.
+* The most flexible one is to write your own **Inventor.Core.IQuestion** interface implementation (with **Ask** method). It allows you to change usual logic of question processing and do absolutely everything you want.
+* The compromise is to subclass **Inventor.Questions.Question** class (with **Process** method) and implement it with custom logic.
+If you use default WPF-client, please, add your new questions to [question repository](https://github.com/CourageAndrey/AI/wiki/Extensibility).
