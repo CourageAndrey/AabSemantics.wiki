@@ -11,3 +11,4 @@ A [semantic network](https://en.wikipedia.org/wiki/Semantic_network) is a [knowl
 # Other
 * This project is actually semantic networks related framework. It does not have its own value without end user semantic networks (or knowledge bases or decision making/supporting systems), based on it.
 * If you want to know, how to improve (expand or change) functionality of this engine, please, read [extensibility section](https://github.com/CourageAndrey/AI/wiki/Extensibility).
+* [First sample](https://github.com/CourageAndrey/AI/blob/master/Code/Samples.01.StatementsAndQuestions/Program.cs) how this system works.
