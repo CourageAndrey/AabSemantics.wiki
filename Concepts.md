@@ -1,5 +1,5 @@
 # General
-Concept is represented by **Inventor.Core.IConcept interface** and **Inventor.Core.Base.Concept class**, which implements this interface. IConcept interface inherits **Inventor.Core.IKnowledge** (which inherits **Inventor.Core.INamed** and **Inventor.Core.IIdentifiable**).
+Concept is represented by **Inventor.Core.IConcept interface** and **Inventor.Core.Concepts.Concept class**, which implements this interface. IConcept interface inherits **Inventor.Core.IKnowledge** (which inherits **Inventor.Core.INamed** and **Inventor.Core.IIdentifiable**).
 
 # Properties
 * **ID** (inherited from IIdentifiable) - unique identifier of concept.
