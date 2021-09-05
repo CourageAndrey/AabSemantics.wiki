@@ -19,7 +19,7 @@ Defines set of useful properties:
 Declares **Instantiate** method, which create child ISemanticNetworkContext for certain semantic network (when it creates).
 
 # ISemanticNetworkContext
-This interfaces declares **CreateQuestionContext** method, which creates child IQuestionProcessingContext for corresponding question.
+This interfaces declares **SemanticNetwork** property and **CreateQuestionContext** method, which creates child IQuestionProcessingContext for corresponding question.
 
 # IQuestionProcessingContext
 Both typed and untyped versions of this interface just provide access to **Question** property.
