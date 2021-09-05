@@ -19,17 +19,10 @@ Defines set of useful properties:
 Declares **Instantiate** method, which create child ISemanticNetworkContext for certain semantic network (when it creates).
 
 # ISemanticNetworkContext
-This interfaces declares **CreateQuestionContext** method, which creates child IQuestionProcessingContext for corresponding question. Properties:
-* **SemanticNetwork** - semantic network.
-* **StatementRepository** - metadata repository, which contains definitions of all allowed statement types.
-* **QuestionRepository** - metadata repository, which contains definitions of all allowed question types.
-* **AttributeRepository** - metadata repository, which contains definitions of all allowed attribute types.
-
-If you want to read more about repositories, please refer to [extensibility section](https://github.com/CourageAndrey/AI/wiki/Extensibility).
+This interfaces declares **CreateQuestionContext** method, which creates child IQuestionProcessingContext for corresponding question.
 
 # IQuestionProcessingContext
 Both typed and untyped versions of this interface just provide access to **Question** property.
-
 
 ***
 [Contexts classes unit tests](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Test/Base/ContextsTest.cs) can reveal more details.
