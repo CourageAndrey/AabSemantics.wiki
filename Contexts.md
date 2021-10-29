@@ -25,4 +25,4 @@ This interfaces declares **SemanticNetwork** property and **CreateQuestionContex
 Both typed and untyped versions of this interface just provide access to **Question** property.
 
 ***
-[Contexts classes unit tests](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Test/Base/ContextsTest.cs) can reveal more details.
+[Contexts classes unit tests](https://github.com/CourageAndrey/AI/blob/master/Code/Tests/Inventor.Semantics.Test/Base/ContextsTest.cs) can reveal more details.
