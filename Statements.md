@@ -1,5 +1,5 @@
 # General
-Statement is represented by **Inventor.Core.IStatement interface** and bunch of classes (listed below), which implement this interface. IStatement interface inherits **Inventor.Core.IKnowledge** (which inherits **Inventor.Core.INamed** and **Inventor.Core.IIdentifiable**).
+Statement is represented by **Inventor.Semantics.IStatement interface** and bunch of classes (listed below), which implement this interface. IStatement interface inherits **Inventor.Semantics.IKnowledge** (which inherits **Inventor.Semantics.INamed** and **Inventor.Semantics.IIdentifiable**).
 
 # Properties
 * **ID** (inherited from IIdentifiable) - unique identifier of statement.
@@ -29,7 +29,7 @@ You can also declare statements in subject-form. For example, all lines below do
 * var newStatement = semanticNetwork.DeclareThat(descendant).IsDescendantOf(ancestor);
 * var newStatement = semanticNetwork.DeclareThat(ancestor).IsAncestorOf(descendant);
 
-See SubjectStatementExtensions class [source code](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Core/Statements/StatementBuilder.cs) or [unit tests](https://github.com/CourageAndrey/AI/blob/master/Code/Inventor.Test/Statements/StatementBuilderTest.cs) for more details.
+See SubjectStatementExtensions class [source code](https://github.com/CourageAndrey/AI/blob/master/Code/Core/Inventor.Semantics/Statements/StatementBuilder.cs) or [unit tests](https://github.com/CourageAndrey/AI/blob/master/Code/Tests/Inventor.Semantics.Test/Statements/StatementBuilderTest.cs) for more details.
 
 # Custom statement classes
 If you use default WPF-client, please, add your new statements to [statement repository](https://github.com/CourageAndrey/AI/wiki/Extensibility).
