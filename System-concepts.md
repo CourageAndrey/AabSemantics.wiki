@@ -16,7 +16,7 @@ Concepts from [Inventor.Semantics.Mathematics.Concepts.ComparisonSigns](https://
 * IsLessThan
 
 # Sequence signs
-Concepts from [Inventor.Semantics.Processes.Concepts.SequenceSigns](Code/Modules/Inventor.Semantics.Processes/Concepts/SequenceSigns.cs) class represent signs, used in **Inventor.Semantics.Processes.Statements.ProcessesStatement** as sequence. List:
+Concepts from [Inventor.Semantics.Processes.Concepts.SequenceSigns](https://github.com/CourageAndrey/AI/blob/master/Code/Modules/Inventor.Semantics.Processes/Concepts/SequenceSigns.cs) class represent signs, used in **Inventor.Semantics.Processes.Statements.ProcessesStatement** as sequence. List:
 * StartsAfterOtherStarted,
 * StartsWhenOtherStarted,
 * StartsBeforeOtherStarted
