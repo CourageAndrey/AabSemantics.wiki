@@ -6,6 +6,7 @@ A [semantic network](https://en.wikipedia.org/wiki/Semantic_network) is a [knowl
 * [Concept](https://github.com/CourageAndrey/AI/wiki/Concepts)
 * [Statement](https://github.com/CourageAndrey/AI/wiki/Statements)
 * [Question](https://github.com/CourageAndrey/AI/wiki/Questions)
+* [Mutation](https://github.com/CourageAndrey/AI/wiki/Mutations)
 
 
 # Other
