@@ -13,3 +13,4 @@ A [semantic network](https://en.wikipedia.org/wiki/Semantic_network) is a [knowl
 * This project is actually semantic networks related framework. It does not have its own value without end user semantic networks (or knowledge bases or decision making/supporting systems), based on it.
 * If you want to know, how to improve (expand or change) functionality of this engine, please, read [extensibility section](https://github.com/CourageAndrey/AI/wiki/Extensibility).
 * [First sample](https://github.com/CourageAndrey/AI/blob/master/Code/Samples/Inventor.Semantics.Sample01.StatementsAndQuestions/Program.cs) demonstrates how this system works.
+* [Sample 09](https://github.com/CourageAndrey/AI/blob/master/Code/Samples/Samples.Semantics.Sample09.EntityFramework/Program.cs) demostrates how to map semantic networks to Entity Framework databases.
