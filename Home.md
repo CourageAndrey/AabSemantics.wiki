@@ -12,6 +12,6 @@ A [semantic network](https://en.wikipedia.org/wiki/Semantic_network) is a [knowl
 # Other
 * This project is actually semantic networks related framework. It does not have its own value without end user semantic networks (or knowledge bases or decision making/supporting systems), based on it.
 * If you want to know, how to improve (expand or change) functionality of this engine, please, read [extensibility section](https://github.com/CourageAndrey/AI/wiki/Extensibility).
-* [First sample](https://github.com/CourageAndrey/AI/blob/master/Code/Samples/Inventor.Semantics.Sample01.StatementsAndQuestions/Program.cs) demonstrates how this system works.
-* [Sample 09](https://github.com/CourageAndrey/AI/blob/master/Code/Samples/Samples.Semantics.Sample09.EntityFramework/Program.cs) demostrates how to map semantic networks to Entity Framework databases.
-* There are two sample client applications: [Desktop (WPF-based)](https://github.com/CourageAndrey/AI/blob/master/Code/Clients/Inventor.SimpleWpfClient) and [REST (WebAPI-based)](https://github.com/CourageAndrey/AI/blob/master/Code/Clients/Inventor.SimpleRestClient).
+* [First sample](https://github.com/CourageAndrey/AI/blob/master/Code/Samples/AabSemantics.Sample01.StatementsAndQuestions/Program.cs) demonstrates how this system works.
+* [Sample 09](https://github.com/CourageAndrey/AI/blob/master/Code/Samples/AabSemantics.Sample09.EntityFramework/Program.cs) demostrates how to map semantic networks to Entity Framework databases.
+* There are two sample client applications: [Desktop (WPF-based)](https://github.com/CourageAndrey/AI/blob/master/Code/Clients/AabSemantics.SimpleWpfClient) and [REST (WebAPI-based)](https://github.com/CourageAndrey/AI/blob/master/Code/Clients/AabSemantics.SimpleRestClient).
