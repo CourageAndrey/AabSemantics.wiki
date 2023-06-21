@@ -1,5 +1,5 @@
 # General
-Semantic network is represented by **Inventor.Semantics.ISemanticNetwork interface** and **Inventor.Semantics.SemanticNetwork class**, which implements this interface. ISemanticNetwork interface inherits **Inventor.Semantics.INamed**.
+Semantic network is represented by **AabSemantics.ISemanticNetwork interface** and **AabSemantics.SemanticNetwork class**, which implements this interface. ISemanticNetwork interface inherits **AabSemantics.INamed**.
 
 # Properties
 * **Name** (inherited from INamed) - displayed name of semantic network. As it is localizable, please, refer to [corresponding wiki page](https://github.com/CourageAndrey/AI/wiki/Localization).
