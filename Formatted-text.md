@@ -1,5 +1,5 @@
 # Overview
-This project works with amount of various texts of different size and structure. There are two interfaces: **Inventor.Semantics.IText** and **Inventor.Semantics.ITextRepresenter**, which help to operate (and display) them.
+This project works with amount of various texts of different size and structure. There are two interfaces: **AabSemantics.IText** and **AabSemantics.ITextRepresenter**, which help to operate (and display) them.
 
 # Texts
 **IText** interface itself is intended to represent some part of structured hypertext. It has single method IDictionary<String, IKnowledge> GetParameters() method and two derived interfaces: **ITextContainer** (with IList<IText> Items property) and **ITextDecorator** (with IText InnerText property). **IText** interface has many Append-extensions, allowing to combine different text primitives with each other. Existing IText implementations are described below.
@@ -46,4 +46,4 @@ Items containers:
 * StringBuilder Represent(HeaderDecorator, ILanguage)
 * StringBuilder Represent(ParagraphDecorator, ILanguage)
 
-Two existing implementations of **ITextRepresenter** interface are **Inventor.Semantics.Text.PlainStringTextRepresenter** and **Inventor.Semantics.Text.HtmlTextRepresenter**, which both are extensible and are defined as singleton-fields within **Inventor.Semantics.TextRepresenters** class. **PlainStringTextRepresenter** converts **IText** to plain readable string. **HtmlTextRepresenter** converts **IText** to hypertext string, which can be viewed within any web browser.
+Two existing implementations of **ITextRepresenter** interface are **AabSemantics.Text.PlainStringTextRepresenter** and **AabSemantics.Text.HtmlTextRepresenter**, which both are extensible and are defined as singleton-fields within **AabSemantics.TextRepresenters** class. **PlainStringTextRepresenter** converts **IText** to plain readable string. **HtmlTextRepresenter** converts **IText** to hypertext string, which can be viewed within any web browser.
