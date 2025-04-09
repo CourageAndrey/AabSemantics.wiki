@@ -22,6 +22,7 @@ Statement is represented by **AabSemantics.IStatement interface** and bunch of c
 * **SignValueStatement** - defines "S sign value of C is V" relationships.
 * **ComparisonStatement** - defines some kind of equation between two values.
 * **ProcessesStatement** - defines some kind of sequence between two processes.
+* **CustomStatement** - allows to define any untyped statement connecting many different concepts.
 
 # Declarative (subject-driven) form
 You can also declare statements in subject-form. For example, all lines below do the same:
