@@ -23,6 +23,7 @@ Question is the way to ask semantic network in order to check your assumptions. 
 * **ProcessesQuestion** - compares mutual sequence of two processes (defined by Processes statements).
 * **SignValueQuestion** - gets the value of some sign of certain concept (defined by HasSignValue statements).
 * **WhatQuestion** - describes concept according to some of its statements (Is, HasSign and HasSignValue).
+* **CustomStatementQuestion** - allow to perform search across custom statements.
 
 # Declarative form
 You can also ask questions in declarative form. For example, all lines below do the same:
