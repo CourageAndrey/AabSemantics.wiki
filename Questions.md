@@ -38,3 +38,6 @@ Feel free to add your own types of questions. There are 3 ways to do this:
 * The most flexible one is to write your own **AabSemantics.IQuestion** interface implementation (with **Ask** method). It allows you to change usual logic of question processing and do absolutely everything you want.
 * The compromise is to subclass **AabSemantics.Questions.Question** class (with **Process** method) and implement it with custom logic.
 If you use default WPF-client, please, add your new questions to [question repository](https://github.com/CourageAndrey/AI/wiki/Extensibility).
+
+# Asynchronous processing
+After second release of NuGet package question processing is made asynchronous by default. **Ask()** method now is extension one, allowing to ask questions as before. The main way to ask now is **AskAsync()** method.
