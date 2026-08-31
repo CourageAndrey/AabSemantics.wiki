@@ -46,4 +46,7 @@ Items containers:
 * StringBuilder Render(HeaderDecorator, ILanguage)
 * StringBuilder Render(ParagraphDecorator, ILanguage)
 
-Two existing implementations of **ITextRender** interface are **AabSemantics.Text.PlainStringTextRender** and **AabSemantics.Text.HtmlTextRender**, which both are extensible and are defined as singleton-fields within **AabSemantics.TextRender** class. **PlainStringTextRender** converts **IText** to plain readable string. **HtmlTextRender** converts **IText** to hypertext string, which can be viewed within any web browser.
+Two existing implementations of **ITextRender** interface:
+* **AabSemantics.Text.PlainStringTextRender** converts **IText** to plain readable string
+* **AabSemantics.Text.HtmlTextRender** converts **IText** to hypertext string, which can be viewed within any web browser
+* **AabSemantics.Text.MakefileTextRender** converts **IText** to MD (MakeFile) string
